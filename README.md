@@ -23,10 +23,10 @@ I am particularly interested in how mathematical representations of biological s
 **Research intern — Laboratory of Ultrastructural Pathology**  
 *“Victor Babeș” National Institute of Pathology, Bucharest · May 2026–present*
 
-Developing annotation-aware deep learning methods for colorectal histopathology, with a focus on tissue localisation, semantic segmentation and ordinal morphological grading. My work investigates learning under incomplete annotation, robust feature representations and clinically meaningful model evaluation.
+Invited to contribute to the laboratory's computational research activities, with a focus on developing deep learning and data-driven solutions for both histopathological applications and experimental wet-lab research, across ongoing and prospective interdisciplinary projects.
+Currently developing annotation-aware deep learning methods for colorectal histopathology, with a focus on tissue localisation, semantic segmentation and ordinal morphological grading. My work investigates learning under incomplete annotation, robust feature representations and clinically meaningful model evaluation.
 
-Research under Dr. Emanuel Tudor Fertig, Head of Laboratory, in collaboration with Leonard Savu. Alongside this work, my independent projects explore molecular biomarker reproducibility and quantitative modelling of RNA structure.
-
+Research under Dr. Emanuel Tudor Fertig, Head of Laboratory, in collaboration with the Ultrastructural Pathology laboratory team.
 ### Selected research projects
 
 | Project | Research focus and selected findings |
