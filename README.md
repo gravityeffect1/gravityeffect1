@@ -39,10 +39,9 @@ Developing annotation-aware deep learning methods for colorectal histopathology,
 
 ### Other work
 
-[Neural Decay](https://github.com/gravityeffect1/blog-neural-decay) — writing at the intersection of medicine, mathematics and computation.  
+[Neural Decay](https://github.com/gravityeffect1/blog-neural-decay) — personal blog, writing at the intersection of medicine, mathematics and computation.  
 [Sensa](https://github.com/gravityeffect1/sensa) — Romanian-language HPV and cervical cancer education assistant.  
 [Histology Made by Gamers](https://github.com/gravityeffect1/ross-by-gamers) — interactive histology education.
 
-Outside research, I enjoy scientific illustration and building educational tools.
 
 *Natura non facit saltus.*
