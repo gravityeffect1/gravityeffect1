@@ -2,7 +2,7 @@
 
 # Sara-Mihaela Șova
 
-**Medical student · Computational medicine · Quantitative biology**
+**Medical student · Computational medicine · Signal Processing · Computational biology · Applied mathematics · ML · DL**
 
 *Carol Davila University of Medicine and Pharmacy · Bucharest, Romania*
 
